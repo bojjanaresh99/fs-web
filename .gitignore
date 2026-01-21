@@ -10,6 +10,8 @@
 
 # production
 /build
+build.zip
+public/images/*.mp4
 
 # misc
 .DS_Store
